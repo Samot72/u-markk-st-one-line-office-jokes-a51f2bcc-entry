@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const LINE = "Our printer only jams when the document is urgent, the boss is watching, and I have already told everyone it is printed.";
+const LINE = "Our printer only jams when the document is urgent, the boss is watching, and I've already told the whole office it's printed.";
 
 function fail(msg: string): never {
   throw new Error(msg);
